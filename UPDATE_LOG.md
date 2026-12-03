@@ -953,3 +953,6 @@ of truth). Added `window.WC_LAST_VERIFIED` + a freshness line in the page footer
 
 ### 2026-12-03
 - Auto-updated match schedule/scores from FIFA API.
+
+### 2026-12-04
+- Auto-updated match schedule/scores from FIFA API.
